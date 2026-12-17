@@ -1,0 +1,11 @@
+#month-menu { display:flex; flex-direction:column; align-items:flex-end; gap:10px; min-width:0; }
+.display-modes, .month-options { display:flex; flex-wrap:wrap; justify-content:flex-end; align-items:center; gap:4px; }
+.display-modes { font-size:10px; gap:7px; }
+.display-modes label { display:inline-flex; align-items:center; gap:2px; white-space:nowrap; cursor:pointer; }
+.display-modes input { margin:0; width:12px; height:12px; accent-color:#3977c3; }
+.month-options button { border:1px solid #b77b59; border-radius:20px; background:transparent; color:#955334; padding:3px 6px; font:600 11px Georgia,serif; cursor:pointer; }
+.month-options.mode-2 button:not(.today-button) { width:24px; height:24px; padding:0; border-radius:50%; }
+.month-options button:hover { background:#e7d2b7; }
+.month-options button.-selected, .month-options button.today-button { background:#a45c37; color:white; border-color:#a45c37; }
+.month-options button.today-button { border-radius:2px; min-width:64px; }
+@media(max-width:480px) { #month-menu { align-items:center; } .display-modes,.month-options { justify-content:center; } }
