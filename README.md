@@ -68,13 +68,15 @@ An interactive, autumn-inspired React calendar developed by Shahariar Fahim for 
 
 ## Validation
 
+    npm test
     npm run lint
     npm run build
 
 ## Version History
 
 - V1: Original calendar implementation
-- V2: Final enhanced React calendar
+- [V2: Enhanced React calendar](https://github.com/shahariarfahimdev/Advanced-React-Calendar-V2)
+- V3: Premium income tracking and monthly reconciliation
 
 
 [Original V1 Repository](https://github.com/shahariarfahimdev/Advanced-React-Calendar)
